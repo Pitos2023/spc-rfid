@@ -1,24 +1,25 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import LogIn from './LogIn';
+import ParentDashboard from './Parents/ParentDashboard';
+import ParentNotif from './Parents/ParentNotif';
+import GuardDashboard from './Guard/GuardDashboard';
+import AssistPrincipalDashboard from './AssistantPrincipal/AssistPrincipalDashboard';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <Routes>
+        <Route path="/" element={<LogIn />} />
+
+        <Route path='/parent-dashboard' element={<ParentDashboard />} />
+        <Route path='/parent-notification' element={<ParentNotif/>}/>
+
+        <Route path='/guard-dashboard' element={<GuardDashboard/>}/>
+
+        <Route path='/assistant-principal-dashboard' element={<AssistPrincipalDashboard/>}/>
+      </Routes>
+    </Router>
   );
 }
 

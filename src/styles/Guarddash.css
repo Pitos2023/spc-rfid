@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css?family=Junge');
+
+body{
+  font-family: Junge, sans-serif;
+}
+
+.navbar{
+    background-color: hsl(353, 57%, 22%);
+    padding: 10px;
+    text-align: right;
+}
+
+.filter-section{
+    padding: 0 0 10px;
+    text-align: right;
+}
+
+.filter-section select{
+    padding: 10px;
+    text-size-adjust: 10px;
+}
+
+table {
+    font-family: arial, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th{
+    border: 1px solid #dddddd;
+    background-color: #BBFFD6;
+    text-align: left;
+}
+
+td{
+    border: 1px solid #dddddd;
+    text-align: left;
+    padding: 8px;
+}
+
+tr:nth-child(even) {
+    background-color: #dddddd;
+}
