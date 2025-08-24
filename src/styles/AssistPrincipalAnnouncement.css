@@ -1,0 +1,96 @@
+.navbar-assistant{
+    background-color: hsl(353, 57%, 22%);
+    text-align: right;
+}
+
+.navbar-assistant img{
+    background-color: hsl(353, 57%, 22%);
+    padding: 10px;
+    visibility: hidden;
+    text-align: right;
+}
+
+.dashboard-container {
+    display: flex;
+    gap: 24px;
+    padding: 32px;
+}
+
+.announcement-form-container,
+.recent-announcements-container {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    padding: 24px;
+    flex: 1;
+    min-width: 340px;
+}
+
+.announcement-form-container {
+    margin-right: 12px;
+}
+
+.recent-announcements-container {
+    max-width: 350px;
+}
+
+.input {
+    width: 100%;
+    margin-bottom: 16px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+}
+
+.checkbox-group {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.publish-btn {
+    background: #1a3fa3;
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.announcement-card {
+    background: #f9f9f9;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+    border: 1px solid #eee;
+}
+
+.announcement-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.announcement-title {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.announcement-status {
+    background: #d4f8e8;
+    color: #1a7f37;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.announcement-meta {
+    font-size: 14px;
+    color: #888;
+    margin-top: 6px;
+    display: flex;
+    gap: 8px;
+}

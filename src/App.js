@@ -4,7 +4,9 @@ import LogIn from './LogIn';
 import ParentDashboard from './Parents/ParentDashboard';
 import ParentNotif from './Parents/ParentNotif';
 import GuardDashboard from './Guard/GuardDashboard';
-import AssistPrincipalDashboard from './AssistantPrincipal/AssistPrincipalDashboard';
+import GuardNotification from './Guard/GuardNotification';
+import AssistPrincipalAnnouncement from './AssistantPrincipal/AssistPrincipalAnnouncement';
+import AssistantPrincipalParentAnnounce from './AssistantPrincipal/AssistantPrincipalParentAnnounce';
 
 function App() {
   return (
@@ -16,8 +18,10 @@ function App() {
         <Route path='/parent-notification' element={<ParentNotif/>}/>
 
         <Route path='/guard-dashboard' element={<GuardDashboard/>}/>
+        <Route path='/guard-notification' element={<GuardNotification/>}/>
 
-        <Route path='/assistant-principal-dashboard' element={<AssistPrincipalDashboard/>}/>
+        <Route path='/assistant-principal-announcement' element={<AssistPrincipalAnnouncement/>}/>
+        <Route path='/assistant-principal-parent-announcement' element={<AssistantPrincipalParentAnnounce/>}/>
       </Routes>
     </Router>
   );

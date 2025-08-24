@@ -1,0 +1,33 @@
+.notification-container {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    padding: 24px;
+    max-width: 400px;
+    margin: 32px auto;
+    border: 1px solid #eee;
+}
+
+.notification-container h2 {
+    margin-bottom: 18px;
+}
+
+.input {
+    width: 100%;
+    margin-bottom: 18px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+}
+
+.send-btn {
+    background: #1a3fa3;
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+}
